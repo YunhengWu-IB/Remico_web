@@ -86,6 +86,23 @@ a:hover {
     background-color: #CA6F1E;
 }
 
+.button.disabled,
+.button.disabled:hover {
+    background-color: #bbb;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+.notice-banner {
+    margin: 15px 0;
+    padding: 15px 20px;
+    background-color: #FFF3CD;
+    border-left: 6px solid #E74C3C;
+    border-radius: 6px;
+    color: #7A2E0E;
+    line-height: 1.6;
+}
+
 
 
 .code-block {
